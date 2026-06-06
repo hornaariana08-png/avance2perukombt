@@ -1,0 +1,195 @@
+[
+  {
+    "id": 1,
+    "nombre": "Keiko Fujimori",
+    "partido": "Fuerza Popular",
+    "imagen": "assets/keiko.jpg",
+
+    "info": "Candidata con amplia experiencia política.",
+
+    "fortalezas": [
+      "Experiencia política",
+      "Reconocimiento nacional",
+      "Organización fuerte"
+    ],
+
+    "debilidades": [
+      "Alta desaprobación",
+      "Investigaciones judiciales",
+      "Polarización política"
+    ]
+  },
+
+  {
+    "id": 2,
+    "nombre": "Rafael López Aliaga",
+    "partido": "Renovación Popular",
+    "imagen": "assets/lopez.jpg",
+
+    "info": "Empresario y político conservador.",
+
+    "fortalezas": [
+      "Experiencia empresarial",
+      "Popularidad en Lima",
+      "Discurso directo"
+    ],
+
+    "debilidades": [
+      "Comentarios polémicos",
+      "Posturas radicales",
+      "Críticas constantes"
+    ]
+  },
+
+  {
+    "id": 3,
+    "nombre": "Carlos Álvarez",
+    "partido": "País para Todos",
+    "imagen": "assets/alvarez.jpg",
+
+    "info": "Actor y figura mediática.",
+
+    "fortalezas": ["Carisma", "Popularidad", "Reconocimiento público"],
+
+    "debilidades": [
+      "Poca experiencia política",
+      "Propuestas generales",
+      "Falta de estructura"
+    ]
+  },
+
+  {
+    "id": 4,
+    "nombre": "Verónika Mendoza",
+    "partido": "Nuevo Perú",
+    "imagen": "assets/veronika.jpg",
+
+    "info": "Política de izquierda con enfoque social.",
+
+    "fortalezas": ["Experiencia congresal", "Apoyo juvenil", "Defensa social"],
+
+    "debilidades": [
+      "Polarización ideológica",
+      "Críticas económicas",
+      "Menor apoyo empresarial"
+    ]
+  },
+
+  {
+    "id": 5,
+    "nombre": "George Forsyth",
+    "partido": "Somos Perú",
+    "imagen": "assets/forsyth.jpg",
+
+    "info": "Exalcalde con enfoque en seguridad ciudadana.",
+
+    "fortalezas": [
+      "Imagen renovadora",
+      "Popularidad mediática",
+      "Experiencia municipal"
+    ],
+
+    "debilidades": [
+      "Poca experiencia nacional",
+      "Críticas a gestión",
+      "Propuestas generales"
+    ]
+  },
+
+  {
+    "id": 6,
+    "nombre": "Hernando de Soto",
+    "partido": "Avanza País",
+    "imagen": "assets/desoto.jpg",
+
+    "info": "Economista reconocido internacionalmente.",
+
+    "fortalezas": [
+      "Prestigio internacional",
+      "Conocimiento económico",
+      "Experiencia técnica"
+    ],
+
+    "debilidades": ["Desconexión juvenil", "Edad avanzada", "Campaña distante"]
+  },
+
+  {
+    "id": 7,
+    "nombre": "Yonhy Lescano",
+    "partido": "Acción Popular",
+    "imagen": "assets/lescano.jpg",
+
+    "info": "Político con enfoque anticorrupción.",
+
+    "fortalezas": [
+      "Trayectoria política",
+      "Experiencia legislativa",
+      "Imagen anticorrupción"
+    ],
+
+    "debilidades": [
+      "Campaña irregular",
+      "Poco apoyo urbano",
+      "Menor presencia internacional"
+    ]
+  },
+
+  {
+    "id": 8,
+    "nombre": "Pedro Castillo",
+    "partido": "Perú Libre",
+    "imagen": "assets/castillo.jpg",
+
+    "info": "Profesor rural y exdirigente sindical.",
+
+    "fortalezas": [
+      "Conexión con provincias",
+      "Apoyo sindical",
+      "Imagen popular"
+    ],
+
+    "debilidades": [
+      "Crisis políticas",
+      "Críticas económicas",
+      "Inexperiencia presidencial"
+    ]
+  },
+
+  {
+    "id": 9,
+    "nombre": "Julio Guzmán",
+    "partido": "Partido Morado",
+    "imagen": "assets/guzman.jpg",
+
+    "info": "Economista con propuestas modernas.",
+
+    "fortalezas": ["Perfil técnico", "Apoyo juvenil", "Propuestas modernas"],
+
+    "debilidades": [
+      "Poca representación",
+      "Campañas irregulares",
+      "Menor presencia nacional"
+    ]
+  },
+
+  {
+    "id": 10,
+    "nombre": "César Acuña",
+    "partido": "Alianza para el Progreso",
+    "imagen": "assets/acuna.jpg",
+
+    "info": "Empresario y fundador universitario.",
+
+    "fortalezas": [
+      "Recursos económicos",
+      "Experiencia regional",
+      "Presencia partidaria"
+    ],
+
+    "debilidades": [
+      "Cuestionamientos académicos",
+      "Imagen controversial",
+      "Críticas políticas"
+    ]
+  }
+]

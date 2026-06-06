@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  background: linear-gradient(135deg, #8a1e1e, #eb7425, #fabc60);
+  min-height: 100vh;
+}
+
+/* HEADER */
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+}
+
+header h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+
+/* BIENVENIDA */
+
+h2 {
+  text-align: center;
+  color: white;
+}
+
+/* REGISTRO */
+
+.login {
+  max-width: 450px;
+  margin: 70px auto;
+  background: white;
+  padding: 35px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.login h2 {
+  color: #eb7e25;
+  margin-bottom: 20px;
+}
+
+.login input {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-family: "Outfit", sans-serif;
+}
+
+.login button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 12px;
+  background: #eb3c25;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login button:hover {
+  background: #d8391d;
+  transform: translateY(-2px);
+}
+
+/* BUSCADOR */
+
+input[type="text"] {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* DETALLE DEL CANDIDATO */
+
+.detail {
+  width: 90%;
+  max-width: 1100px;
+  margin: 25px auto;
+  background: white;
+  padding: 35px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.detail h2 {
+  color: #eb2525;
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.detail h3 {
+  margin-top: 20px;
+  color: #8a371e;
+}
+
+.detail p {
+  margin-top: 15px;
+  line-height: 1.8;
+}
+
+.detail ul {
+  margin-top: 10px;
+  padding-left: 25px;
+}
+
+.detail li {
+  margin-bottom: 8px;
+}
+
+.detail img {
+  width: 300px;
+  display: block;
+  margin: 30px auto 0;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* TARJETAS */
+
+.card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.card div {
+  padding: 20px;
+}
+
+.card h2 {
+  color: #eb3c25;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.card p {
+  color: #eff7f5;
+  margin-top: 8px;
+}
+
+/* SCROLL */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #eb5325;
+  border-radius: 20px;
+}
